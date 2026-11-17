@@ -69,3 +69,7 @@ C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\De
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\guardia_avance.xnb
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\reposo.xnb
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\rodar.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hueco_ataque.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hueco_ataque_avance.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hueco_aturdido.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hueco_caminar.xnb

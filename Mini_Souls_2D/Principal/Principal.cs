@@ -1,13 +1,8 @@
-﻿
-
+﻿using System;
+using System.Collections;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Content;
-using System.Collections.Generic;
-using Mini_Souls_2D.Enemigos;
-using Mini_Souls_2D.herramientas;
-using System.Collections;
-
 using Mini_Souls_2D.Enemigos;
 using Mini_Souls_2D.herramientas;
 using Mini_Souls_2D.personaje;
@@ -23,6 +18,11 @@ namespace Mini_Souls_2D.principal
         private Texture2D imagenRodar;
         private Texture2D imagenGuardia;
         private Texture2D imagenGuardiaAvance;
+
+        private Texture2D imagenHuecoCaminar;
+        private Texture2D imagenHuecoAtaque;
+        private Texture2D imagenHuecoAtaqueAvance;
+        private Texture2D imagenHuecoAturdido;
 
         private readonly ArrayList enemigos = new ArrayList();
 
@@ -40,6 +40,7 @@ namespace Mini_Souls_2D.principal
             Texture2D imagenFondo = content.Load<Texture2D>("esenario");
             mapa = new Escenario(imagenFondo);
             cargarTexturasPersonaje(content, graphics);
+            cargarTexturasNoMuerto(content, graphics);
 
             Vector2 centroDelMapa = new Vector2(mapa.TexturaFondo.Width / 2f, mapa.TexturaFondo.Height / 2f);
 
@@ -53,15 +54,38 @@ namespace Mini_Souls_2D.principal
                 rodar: imagenRodar,
                 posicionInicial: centroDelMapa);
 
+            CargarEnemigo();
             camara.Actualizar(jugador.Posicion, anchoPantalla, altoPantalla);
+        }
+
+        private void CargarEnemigo()
+        {
+            enemigos.Clear();
+
+            float angulo = Random.Shared.NextSingle() * MathHelper.TwoPi;
+            float distancia = MathHelper.Lerp(180f, 280f, Random.Shared.NextSingle());
+            Vector2 direccion = new Vector2(MathF.Cos(angulo), MathF.Sin(angulo));
+            Vector2 posicionSpawn = jugador.Posicion + direccion * distancia;
+
+            enemigos.Add(new NoMuerto(
+                caminar: imagenHuecoCaminar,
+                ataque: imagenHuecoAtaque,
+                ataqueAvance: imagenHuecoAtaqueAvance,
+                aturdido: imagenHuecoAturdido,
+                posicionSpawn: posicionSpawn));
         }
 
         public void Update(GameTime gameTime)
         {
             jugador.Update(mapa.BordesHitbox, enemigos, camara.Transformacion, gameTime);
+
+            for (int i = 0; i < enemigos.Count; i++)
+            {
+                if (enemigos[i] is Enemigo enemigo)
+                    enemigo.Update(jugador, mapa.BordesHitbox, gameTime);
+            }
+
             camara.Actualizar(jugador.Posicion, anchoPantalla, altoPantalla);
-
-
         }
 
         public void Draw(SpriteBatch spriteBatch)
@@ -69,10 +93,14 @@ namespace Mini_Souls_2D.principal
             spriteBatch.Begin(transformMatrix: camara.Transformacion, samplerState: SamplerState.PointClamp);
 
             mapa.Draw(spriteBatch);
+
+            for (int i = 0; i < enemigos.Count; i++)
+            {
+                if (enemigos[i] is Enemigo enemigo)
+                    enemigo.Draw(spriteBatch);
+            }
+
             jugador.Draw(spriteBatch);
-
-
-
             spriteBatch.End();
         }
 
@@ -87,6 +115,14 @@ namespace Mini_Souls_2D.principal
             imagenRodar = content.Load<Texture2D>("rodar");
             imagenGuardia = content.Load<Texture2D>("guardia");
             imagenGuardiaAvance = content.Load<Texture2D>("guardia_avance");
+        }
+
+        public void cargarTexturasNoMuerto(ContentManager content, GraphicsDeviceManager graphics)
+        {
+            imagenHuecoCaminar = content.Load<Texture2D>("hueco_caminar");
+            imagenHuecoAtaque = content.Load<Texture2D>("hueco_ataque");
+            imagenHuecoAtaqueAvance = content.Load<Texture2D>("hueco_ataque_avance");
+            imagenHuecoAturdido = content.Load<Texture2D>("hueco_aturdido");
         }
     }
 }
