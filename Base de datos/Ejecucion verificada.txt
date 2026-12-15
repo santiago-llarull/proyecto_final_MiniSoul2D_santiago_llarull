@@ -1,0 +1,149 @@
+MINI SOULS 2D | MariaDB 11.4.14
+
+DEMOSTRACIÓN Y ESTADO
+
+consulta	intentos	victorias	derrotas	tasa_victorias	mejor_ms
+V1 Resumen	4	2	2	50.00	78000
+consulta	numero_intento	clase	resultado	duracion_ms	ataques
+V2 Historial	1	caballero	victoria	78000	9
+V2 Historial	2	caballero	derrota	56000	8
+V2 Historial	3	mago	derrota	92000	21
+V2 Historial	4	caballero	victoria	155000	25
+consulta	duracion_ms
+V3 Récord	78000
+consulta	danio_causado	danio_neto
+V4 Daño máximo	270	228
+V4 Daño máximo	270	176
+consulta	danio_recibido	danio_neto
+V5 Derrotas sobre promedio	100	35
+V5 Derrotas sobre promedio	120	112
+consulta	clase
+V6 Clases sin victoria	mago
+consulta	clase	danio_por_ataque
+V7 Ataques eficientes	caballero	30.00
+clase	intentos	victorias	mejor_ms
+caballero	3	2	78000
+mago	1	0	NULL
+prueba	valor_anterior
+U1	TP_e2dfdfb5-e4c8-
+prueba	valor_nuevo
+U1	TP_e2dfdfb5-e4c8-_edit
+prueba	valor_anterior
+U2	9
+prueba	valor_nuevo
+U2	10
+prueba	valor_anterior
+U3	derrota
+prueba	valor_nuevo
+U3	victoria
+prueba	metricas_restantes
+D1	0
+prueba	partidas_anonimizadas
+D2	3
+prueba	arenas_restantes
+D3	0
+operacion	antes	despues
+resultado	derrota	victoria
+baja	derrota	NULL
+operacion	filas_de_prueba_restantes
+ROLLBACK	0
+motor	esquema
+11.4.14-MariaDB	mini_souls_2d
+CONSTRAINT_NAME	DELETE_RULE	UPDATE_RULE
+fk_metricas_partida	CASCADE	RESTRICT
+fk_partida_arena	RESTRICT	CASCADE
+fk_partida_clase	RESTRICT	CASCADE
+fk_partida_jugador	SET NULL	CASCADE
+ROUTINE_TYPE	objetos
+FUNCTION	4
+PROCEDURE	3
+vistas
+7
+disparadores
+5
+is_role	cuentas
+N	7
+Y	3
+
+PERMISOS
+
++-----------------+---------------+
+| motor           | esquema       |
++-----------------+---------------+
+| 11.4.14-MariaDB | mini_souls_2d |
++-----------------+---------------+
++---------------------+-------------+-------------+
+| CONSTRAINT_NAME     | DELETE_RULE | UPDATE_RULE |
++---------------------+-------------+-------------+
+| fk_metricas_partida | CASCADE     | RESTRICT    |
+| fk_partida_arena    | RESTRICT    | CASCADE     |
+| fk_partida_clase    | RESTRICT    | CASCADE     |
+| fk_partida_jugador  | SET NULL    | CASCADE     |
++---------------------+-------------+-------------+
++--------------+---------+
+| ROUTINE_TYPE | objetos |
++--------------+---------+
+| FUNCTION     |       4 |
+| PROCEDURE    |       3 |
++--------------+---------+
++--------+
+| vistas |
++--------+
+|      7 |
++--------+
++--------------+
+| disparadores |
++--------------+
+|            5 |
++--------------+
++---------+---------+
+| is_role | cuentas |
++---------+---------+
+| N       |       7 |
+| Y       |       3 |
++---------+---------+
+OK ms2_juego | rol: rol_ms2_juego | consulta autorizada | permiso fuera de su alcance rechazado
+OK ms2_demo | rol: rol_ms2_juego | consulta autorizada | permiso fuera de su alcance rechazado
+OK ms2_analista | rol: rol_ms2_analista | consulta autorizada | permiso fuera de su alcance rechazado
+OK ms2_informes | rol: rol_ms2_analista | consulta autorizada | permiso fuera de su alcance rechazado
+OK ms2_operador | rol: rol_ms2_operador | consulta autorizada | permiso fuera de su alcance rechazado
+OK ms2_soporte | rol: rol_ms2_operador | consulta autorizada | permiso fuera de su alcance rechazado
+OK ms2_auditor | rol: NULL | consulta autorizada | permiso fuera de su alcance rechazado
+
+JUEGO
+
+OK Iniciar limpio, mago=False
+OK Ataques de práctica, puerta cerrada
+OK Paso norte caminando desde el punto inicial
+OK Hueco vencido con controles de juego
+OK Portal alcanzable y espera E
+OK La interacción E lleva al jefe
+OK Derrota
+OK Reloj y acciones excluyen la práctica
+OK Pantalla final detiene la simulación
+False | 00:00:12.9832814 | daño 50/100 | ataques 4 bloqueos 0 evasiones 0
+OK Iniciar limpio, mago=False
+OK Ataques de práctica, puerta cerrada
+OK Paso norte caminando desde el punto inicial
+OK Hueco vencido con controles de juego
+OK Portal alcanzable y espera E
+OK La interacción E lleva al jefe
+OK Victoria
+OK Reloj y acciones excluyen la práctica
+OK Pantalla final detiene la simulación
+True | 00:00:21.9499122 | daño 270/132 | ataques 14 bloqueos 3 evasiones 3
+OK Iniciar limpio, mago=True
+OK Ataques de práctica, puerta cerrada
+OK Paso norte caminando desde el punto inicial
+OK Hueco vencido con controles de juego
+OK Portal alcanzable y espera E
+OK La interacción E lleva al jefe
+OK Victoria
+OK Reloj y acciones excluyen la práctica
+OK Pantalla final detiene la simulación
+True | 00:00:40.9998360 | daño 270/0 | ataques 19 bloqueos 5 evasiones 8
+OK Dos victorias y una derrota permanecen en MariaDB tras reintentos de guardado
+RECORRIDO COMPLETO
+OK Ocho guardados simultáneos conservan una sola partida en MariaDB
+OK SQLite conserva el historial anterior y guarda la clase en intentos nuevos
+INTEGRACIÓN MARIA + COMPONENTES + ANIMACIÓN OK

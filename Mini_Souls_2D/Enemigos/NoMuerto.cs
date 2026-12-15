@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Mini_Souls_2D.herramientas;
@@ -21,10 +21,10 @@ namespace Mini_Souls_2D.Enemigos
         private const int DañoAtaque = 10;
         private const int MultiplicadorAturdido = 5;
         private const float RadioDeteccion = 400f;
-        private const float AlcanceAtaque = 90f;
+        private const float AlcanceAtaque = 65f;
         private const float DistanciaPaso = 40f;
-        private const float RadioHitbox = 30f;
-        private const float TamañoDibujo = 160f;
+        private const float RadioHitbox = 21f;
+        private const float TamañoDibujo = 120f;
         private const int Columnas = 8;
         private const int Filas = 4;
         private const int CuadroImpactoAtaque = 3;
@@ -51,6 +51,7 @@ namespace Mini_Souls_2D.Enemigos
         private bool ataqueDesdePaso;
 
         public Vector2 PosicionSpawn { get; }
+        public override HitboxCircular Hitbox => new HitboxCircular((Vector2)Posicion, RadioHitbox);
         public bool DetectoJugador { get; private set; }
         public bool EstaAtacando => estado == Estado.Ataque;
         public bool EstaAturdido => estado == Estado.Aturdido;
@@ -67,7 +68,8 @@ namespace Mini_Souls_2D.Enemigos
             PosicionSpawn = posicionSpawn;
             Posicion.X = posicionSpawn.X;
             Posicion.Y = posicionSpawn.Y;
-            vida = VidaInicial;
+            VidaMaxima = VidaInicial;
+            vida = VidaMaxima;
             daño = DañoAtaque;
             EstaVivo = true;
         }
@@ -113,6 +115,13 @@ namespace Mini_Souls_2D.Enemigos
                 if (distanciaCuadrada >= RadioDeteccion * RadioDeteccion)
                     return;
 
+                for (int paso = 1; paso < 20; paso++)
+                {
+                    Vector2 punto = Vector2.Lerp(Posicion, jugador.Posicion, paso / 20f);
+                    foreach (Rectangle pared in paredes)
+                        if (pared.Contains(punto))
+                            return;
+                }
                 DetectoJugador = true;
             }
 
@@ -153,7 +162,6 @@ namespace Mini_Souls_2D.Enemigos
         private void IniciarPaso(Vector2 haciaJugador)
         {
             float distancia = haciaJugador.Length();
-            // Se acerca hasta quedar justo dentro del rango de ataque.
             float distanciaPaso = Math.Min(DistanciaPaso, distancia - (AlcanceAtaque - 1f));
             origenPaso = Posicion;
             destinoPaso = origenPaso + haciaJugador * (distanciaPaso / distancia);
@@ -173,13 +181,21 @@ namespace Mini_Souls_2D.Enemigos
         private bool DesplazarHasta(Vector2 destino, Rectangle[] paredes)
         {
             Vector2 desde = Posicion;
-            // Divide el desplazamiento para detectar paredes finas aunque baje el FPS.
             int tramos = Math.Max(1, (int)Math.Ceiling(Vector2.Distance(desde, destino) / 8f));
-            var hitbox = new HitboxCircular(desde, RadioHitbox);
+            var hitbox = Hitbox;
 
             for (int tramo = 1; tramo <= tramos; tramo++)
             {
                 hitbox.Centro = Vector2.Lerp(desde, destino, tramo / (float)tramos);
+                if (objetivo != null && objetivo.EstaVivo)
+                {
+                    var cuerpoJugador = new HitboxCircular(objetivo.Posicion, objetivo.Hitbox.Radio);
+                    if (hitbox.IntersectaConCirculo(cuerpoJugador)
+                        && Vector2.DistanceSquared(hitbox.Centro, cuerpoJugador.Centro)
+                            <= Vector2.DistanceSquared(Posicion, cuerpoJugador.Centro))
+                        return false;
+                }
+
                 if (paredes != null)
                 {
                     foreach (Rectangle pared in paredes)
@@ -202,8 +218,6 @@ namespace Mini_Souls_2D.Enemigos
             Orientar(objetivo.Posicion - (Vector2)Posicion);
             if (tiempoActual < ataqueDisponibleEn)
                 return;
-
-            // La variante con avance se elige al llegar desde un paso.
             bool pasoReciente = estado == Estado.Paso
                 || (estado == Estado.Pausa && TiempoEnEstado < PausaEntrePasos);
             ataqueDesdePaso = pasoReciente && (Vector2)Posicion != origenPaso;
@@ -219,11 +233,9 @@ namespace Mini_Souls_2D.Enemigos
             if (!impactoRegistrado && transcurrido >= TiempoPorCuadroAtaque * cuadroImpacto)
             {
                 impactoRegistrado = true;
-                if (ObjetivoEnRango())
+                if (ObjetivoEnRango() && new HitboxCircular(Posicion, AlcanceAtaque).Caja.Intersects(objetivo.CajaDaño))
                     objetivo.RecibirDaño(daño, this);
             }
-
-            // RecibirDaño del jugador puede llamar a aturdir durante un parry.
             if (EstaAtacando && transcurrido >= DuracionAtaque)
                 CambiarEstado(Estado.Quieto);
         }
@@ -279,8 +291,6 @@ namespace Mini_Souls_2D.Enemigos
         {
             if (!EstaVivo)
                 return;
-
-            // El primer cuadro del ataque normal sirve como pose de reposo.
             Texture2D textura = Ataque;
             int cuadro = 0;
 

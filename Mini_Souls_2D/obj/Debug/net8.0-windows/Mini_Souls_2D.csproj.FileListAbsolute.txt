@@ -35,11 +35,7 @@ C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\obj\De
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\obj\Debug\net8.0-windows\refint\Mini_Souls_2D.dll
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\obj\Debug\net8.0-windows\Mini_Souls_2D.pdb
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\ataque.xnb
-C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\dummy.xnb
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\esenario.xnb
-C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\movimiento.xnb
-C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\vida.xnb
-C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Mini_Souls_2D.exe
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Mini_Souls_2D.deps.json
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Mini_Souls_2D.runtimeconfig.json
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Mini_Souls_2D.dll
@@ -73,3 +69,41 @@ C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\De
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hueco_ataque_avance.xnb
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hueco_aturdido.xnb
 C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hueco_caminar.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\Mini_Souls_2D_Menu.gif
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\arena.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\Interfaz.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\Titulo.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Microsoft.Data.Sqlite.dll
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\SQLitePCLRaw.core.dll
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\SQLitePCLRaw.provider.winsqlite3.dll
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\umbral.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\01_esquema.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\02_relaciones_y_disparadores.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\03_consultas.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\04_procedimientos.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\05_roles.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\06_demostracion.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\07_estado.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\coloso_animado.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Base de datos\SQLite\esquema.sql
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\02_patio_primera_hoguera.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\03_sala_demonio.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\05_pasillo_arquero.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\caballero_aparicion.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_aparicion.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_ataque.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_ataque_avance.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_caminar.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_guardia.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_guardia_avance.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_parry.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_reposo.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\hechicero_rodar.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\menu_animado.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\parry.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\proyectil_azul.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\barras_vida_atlas.xnb
+C:\Users\Usuario\proyecto_final_MiniSoul2D_santiago_llarull\Mini_Souls_2D\bin\Debug\net8.0-windows\Content\relleno_vida.xnb

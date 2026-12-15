@@ -8,3 +8,8 @@ obj/
 *.sln.docstates
 TestResults/
 *.log
+partidas.sqlite
+partidas.sqlite-*
+cuentas-locales.json
+administrador.ini
+Jugar/

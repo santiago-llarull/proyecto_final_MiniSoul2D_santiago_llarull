@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mini_Souls_2D")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6bebe2abd045225225536aa5477cb9f9ffdc07c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6cda57cda95706c3f778c2f5dde35f2e7eb19815")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mini_Souls_2D")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mini_Souls_2D")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

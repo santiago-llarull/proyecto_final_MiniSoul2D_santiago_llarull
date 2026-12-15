@@ -1,5 +1,4 @@
 
-#----------------------------- Global Properties ----------------------------#
 
 /outputDir:bin/$(Platform)
 /intermediateDir:obj/$(Platform)
@@ -8,10 +7,6 @@
 /profile:Reach
 /compress:False
 
-#-------------------------------- References --------------------------------#
-
-
-#---------------------------------- Content ---------------------------------#
 
 
 
@@ -37,18 +32,6 @@
 /processorParam:ResizeToPowerOfTwo=False
 /processorParam:MakeSquare=False
 /processorParam:TextureFormat=Color
-/build:ataque.png;ataque_viejo.png
-
-#begin ataque.png
-/importer:TextureImporter
-/processor:TextureProcessor
-/processorParam:ColorKeyColor=255,0,255,255
-/processorParam:ColorKeyEnabled=True
-/processorParam:GenerateMipmaps=False
-/processorParam:PremultiplyAlpha=True
-/processorParam:ResizeToPowerOfTwo=False
-/processorParam:MakeSquare=False
-/processorParam:TextureFormat=Color
 /build:ataque.png
 
 #begin caminar.png
@@ -62,18 +45,6 @@
 /processorParam:MakeSquare=False
 /processorParam:TextureFormat=Color
 /build:caminar.png
-
-#begin dummy.png
-/importer:TextureImporter
-/processor:TextureProcessor
-/processorParam:ColorKeyColor=255,0,255,255
-/processorParam:ColorKeyEnabled=True
-/processorParam:GenerateMipmaps=False
-/processorParam:PremultiplyAlpha=True
-/processorParam:ResizeToPowerOfTwo=False
-/processorParam:MakeSquare=False
-/processorParam:TextureFormat=Color
-/build:dummy.png
 
 #begin esenario.png
 /importer:TextureImporter
@@ -159,17 +130,6 @@
 /processorParam:TextureFormat=Color
 /build:hueco_caminar.png
 
-#begin movimiento.png
-/importer:TextureImporter
-/processor:TextureProcessor
-/processorParam:ColorKeyColor=255,0,255,255
-/processorParam:ColorKeyEnabled=True
-/processorParam:GenerateMipmaps=False
-/processorParam:PremultiplyAlpha=True
-/processorParam:ResizeToPowerOfTwo=False
-/processorParam:MakeSquare=False
-/processorParam:TextureFormat=Color
-/build:movimiento.png
 
 #begin reposo.png
 /importer:TextureImporter
@@ -195,15 +155,159 @@
 /processorParam:TextureFormat=Color
 /build:rodar.png
 
-#begin vida.png
+#begin Interfaz.spritefont
+/importer:FontDescriptionImporter
+/processor:FontDescriptionProcessor
+/build:Interfaz.spritefont
+
+#begin Titulo.spritefont
+/importer:FontDescriptionImporter
+/processor:FontDescriptionProcessor
+/build:Titulo.spritefont
+
+#begin arena.png
 /importer:TextureImporter
 /processor:TextureProcessor
-/processorParam:ColorKeyColor=255,0,255,255
-/processorParam:ColorKeyEnabled=True
-/processorParam:GenerateMipmaps=False
-/processorParam:PremultiplyAlpha=True
-/processorParam:ResizeToPowerOfTwo=False
-/processorParam:MakeSquare=False
-/processorParam:TextureFormat=Color
-/build:vida.png
+/build:arena.png
 
+#begin coloso_animado.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:coloso_animado.png
+
+#begin umbral.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:umbral.png
+
+
+#begin 02_patio_primera_hoguera.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:02_patio_primera_hoguera.png
+
+#begin 03_sala_demonio.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:03_sala_demonio.png
+
+
+#begin 05_pasillo_arquero.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:05_pasillo_arquero.png
+
+
+
+
+
+#begin caballero_aparicion.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:caballero_aparicion.png
+
+#begin hechicero_aparicion.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_aparicion.png
+
+#begin hechicero_ataque.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_ataque.png
+
+#begin hechicero_ataque_avance.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_ataque_avance.png
+
+#begin hechicero_caminar.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_caminar.png
+
+#begin hechicero_guardia.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_guardia.png
+
+#begin hechicero_guardia_avance.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_guardia_avance.png
+
+#begin hechicero_parry.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_parry.png
+
+#begin hechicero_reposo.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_reposo.png
+
+#begin hechicero_rodar.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:hechicero_rodar.png
+
+#begin menu_animado.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:menu_animado.png
+
+#begin parry.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:parry.png
+
+#begin proyectil_azul.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:proyectil_azul.png
+
+#begin barras_vida_atlas.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:barras_vida_atlas.png
+
+#begin relleno_vida.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=True
+/build:relleno_vida.png
